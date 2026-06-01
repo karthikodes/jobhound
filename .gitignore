@@ -1,0 +1,12 @@
+# Your personal files — keep them out of git
+profile.md
+prompts/web_routine_prompt.md
+# Run artifacts
+jobs_raw.csv
+jobs_digest.md
+digests/
+*.csv
+# Python
+.venv/
+__pycache__/
+*.pyc
