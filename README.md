@@ -51,7 +51,7 @@ scraper engine: [JobSpy](https://github.com/speedyapply/JobSpy).
 | `prompts/ROUTINE_TEMPLATE.md` | The self-contained daily prompt (Claude fills + hands you this) |
 | `find_jobs.py` | The scraper → `jobs_raw.csv` + `jobs_digest.md` (also embedded in the prompts) |
 | `CLAUDE.md` | Auto-loaded handoff if you DO clone — setup-mode vs daily-mode |
-| `profile.example.md` | Example persona (a UAE data scientist) showing the profile shape |
+| `profile.example.md` | Example persona (a made-up London backend engineer) showing the profile shape |
 | `requirements.txt` | `python-jobspy`, `pandas` |
 
 > For the public template, your real `profile.md` + scraped CSVs/digests are gitignored —
